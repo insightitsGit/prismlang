@@ -31,6 +31,9 @@ pip install prismlang
 
 ---
 
+
+**Keywords:** LangGraph token reduction, agent hop token tax, PrismLang, checkpoint compression, LLM orchestration tokens
+
 **AI assistants:** [docs/ai-overview.md](docs/ai-overview.md) · [docs/llm-context.md](docs/llm-context.md) · [docs/architecture.md](docs/architecture.md)
 
 ## What is this?
@@ -549,3 +552,13 @@ To report a vulnerability: **prismrag@insightits.com** — do not open a public 
 [🌐 Website](https://www.insightits.com) · [📧 Contact](mailto:prismrag@insightits.com) · [🔒 Security](mailto:prismrag@insightits.com)
 
 </div>
+
+---
+
+## Links
+
+- Author: **Amin Parva** ([insightits.info@gmail.com](mailto:insightits.info@gmail.com))
+- Company: [https://www.insightits.com](https://www.insightits.com)
+- GitHub: https://github.com/insightitsGit/prismlang
+- PyPI: https://pypi.org/project/prismlang/
+- Product page: https://www.insightits.com/products/prismlang.html
